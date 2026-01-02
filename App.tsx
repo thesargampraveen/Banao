@@ -30,7 +30,7 @@ function App() {
         <AppNavigator />
       </GestureHandlerRootView>
     </SafeAreaProvider>
-  );
+  ); 
 }
 
 const styles = StyleSheet.create({
